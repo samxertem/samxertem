@@ -1,0 +1,71 @@
+{
+  "prompt": "sam@ertem",
+  "github_since": "2023-12-12",
+  "sections": [
+    {
+      "title": null,
+      "items": [
+        ["Name", "Murathan Sam Ertem"],
+        ["Host", "İzmir University of Economics"],
+        ["Kernel", "Computer Engineering + Mechatronics"],
+        ["Experience", "AI Research Intern, AI Developer"],
+        ["Uptime", "{uptime}"]
+      ]
+    },
+    {
+      "title": "Focus",
+      "items": [
+        ["AI.Frontier", "LLMs, Autonomous Agents, MCP"],
+        ["AI.Retrieval", "RAG, Embeddings, Re-ranking"],
+        ["AI.Learning", "Deep Learning, Reinforcement Learning"],
+        ["AI.Vision", "Computer Vision, Object Detection"],
+        ["AI.Worlds", "Simulation, Game AI, Procedural Gen"]
+      ]
+    },
+    {
+      "title": "Toolkit",
+      "items": [
+        ["Languages.Code", "Python, Java, C#, C, SQL, TypeScript"],
+        ["Languages.Human", "Turkish, English, German"],
+        null,
+        ["Stack.LLM", "Claude, GPT, Gemini, Hugging Face, Ollama, vLLM"],
+        ["Stack.Agents", "LangChain, LangGraph, LlamaIndex, MCP"],
+        ["Stack.Tuning", "Transformers, PEFT/LoRA, Unsloth"],
+        ["Stack.RAG", "FAISS, Qdrant, Chroma, Pinecone, re-rankers"],
+        ["Stack.ML", "PyTorch, TensorFlow, Keras, sklearn, XGBoost"],
+        ["Stack.RL", "Gymnasium, Stable-Baselines3, Unity ML-Agents"],
+        ["Stack.CV", "OpenCV, Ultralytics YOLO, ResNet, Roboflow"],
+        ["Stack.MLOps", "Weights & Biases, MLflow, Docker, FastAPI"],
+        ["Stack.Lab", "Colab, Jupyter, Kaggle, pandas, NumPy"],
+        ["Stack.Apps", "Gradio, Streamlit, React, Dash/Plotly"],
+        ["Stack.Build", "Unity 6, Blender, GitHub Actions, pytest"]
+      ]
+    },
+    {
+      "title": "Signal",
+      "items": [
+        ["Trophy", "ODTÜ Game Jam 2026 Award Winner"],
+        ["Teaching", "IEU Teaching Assistant (Student)"],
+        ["Honours", "Honour Roll, every term since 2025"],
+        ["Council", "MÜDEK Student Representative"],
+        ["Community", "Google Developer Group"]
+      ]
+    },
+    {
+      "title": "Contact",
+      "items": [
+        ["Email.Personal", "murathansam@gmail.com"],
+        ["Email.Student", "sam.ertem@std.ieu.edu.tr"],
+        ["LinkedIn", "in/murathan-sam-ertem"]
+      ]
+    }
+  ],
+  "work": [
+    ["AI Research", "genetics-driven simulation and AI agent environments", "samara"],
+    ["LLM & RAG", "retrieval pipelines, re-ranking and research assistants", "rag"],
+    ["Industry AI", "ML, NLP and computer vision systems built at TAMSDATA", "industry"],
+    ["LLM Systems", "multi-provider LLM chains with prompt-injection defence", "llm"],
+    ["Computer Vision", "image classification and object detection models", "cv"],
+    ["Game AI", "autonomous agents in procedurally generated worlds", "unity"]
+  ]
+}
