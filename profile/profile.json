@@ -9,6 +9,7 @@
         ["Host", "İzmir University of Economics"],
         ["Kernel", "Computer Engineering + Mechatronics"],
         ["Experience", "AI Research Intern, AI Developer"],
+        ["Status", "Open to 2027 AI/ML internships & research labs"],
         ["Uptime", "{uptime}"]
       ]
     },
@@ -23,21 +24,28 @@
       ]
     },
     {
+      "title": "Research",
+      "items": [
+        ["Paper", "Quantitative-genetics engine for humanlike NPCs"],
+        ["Paper.Status", "manuscript in preparation"],
+        ["TÜBİTAK", "Mind Engine: personality, memory, communication"]
+      ]
+    },
+    {
       "title": "Toolkit",
       "items": [
         ["Languages.Code", "Python, Java, C#, C, SQL, TypeScript"],
         ["Languages.Human", "Turkish, English, German"],
         null,
-        ["Stack.LLM", "Claude, GPT, Gemini, Hugging Face, Ollama, vLLM"],
-        ["Stack.Agents", "LangChain, LangGraph, LlamaIndex, MCP"],
-        ["Stack.Tuning", "Transformers, PEFT/LoRA, Unsloth"],
-        ["Stack.RAG", "FAISS, Qdrant, Chroma, Pinecone, re-rankers"],
-        ["Stack.ML", "PyTorch, TensorFlow, Keras, sklearn, XGBoost"],
+        ["Stack.Tuning", "Hugging Face, LoRA/QLoRA, Unsloth"],
+        ["Stack.Serving", "vLLM, Ollama"],
+        ["Stack.Agents", "LangGraph, LlamaIndex, MCP"],
+        ["Stack.RAG", "FAISS, Qdrant, re-rankers"],
+        ["Stack.ML", "PyTorch, TensorFlow, sklearn, XGBoost"],
         ["Stack.RL", "Gymnasium, Stable-Baselines3, Unity ML-Agents"],
-        ["Stack.CV", "OpenCV, Ultralytics YOLO, ResNet, Roboflow"],
+        ["Stack.CV", "OpenCV, Ultralytics YOLO"],
         ["Stack.MLOps", "Weights & Biases, MLflow, Docker, FastAPI"],
-        ["Stack.Lab", "Colab, Jupyter, Kaggle, pandas, NumPy"],
-        ["Stack.Apps", "Gradio, Streamlit, React, Dash/Plotly"],
+        ["Stack.Apps", "Gradio, Streamlit, Dash/Plotly, React"],
         ["Stack.Build", "Unity 6, Blender, GitHub Actions, pytest"]
       ]
     },
