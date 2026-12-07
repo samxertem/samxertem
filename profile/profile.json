@@ -9,7 +9,7 @@
         ["Host", "İzmir University of Economics"],
         ["Kernel", "Computer Engineering + Mechatronics"],
         ["Experience", "AI Research Intern, AI Developer"],
-        ["Status", "Open to 2027 AI/ML internships & research labs"],
+        ["Status", "Open to AI/ML internships & research labs — 2027"],
         ["Uptime", "{uptime}"]
       ]
     },
@@ -26,9 +26,8 @@
     {
       "title": "Research",
       "items": [
-        ["Paper", "Quantitative-genetics engine for humanlike NPCs"],
-        ["Paper.Status", "manuscript in preparation"],
-        ["TÜBİTAK", "Mind Engine: personality, memory, communication"]
+        ["Paper.1", "Quantitative-genetics engine for humanlike NPCs", "(manuscript in preparation)"],
+        ["Paper.2", "Personality, memory & communication in AI agents", "(manuscript in preparation)"]
       ]
     },
     {

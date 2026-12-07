@@ -57,6 +57,14 @@ def kv(key: str, value: str) -> list:
             ("." * dots + " ", C["dim"]), (value, C["value"])]
 
 
+def note(text: str) -> list:
+    """A right-aligned follow-up line under a key/value, in a softer colour."""
+    pad = WIDTH - len(text) - 2
+    if pad < 0:
+        raise SystemExit(f"note too long by {-pad} chars: {text}")
+    return [(". ", C["dim"]), (" " * pad, C["dim"]), (text, C["soft"])]
+
+
 def rule(title: str, prompt: bool = False) -> list:
     if prompt:
         user, host = title.split("@")
@@ -129,8 +137,9 @@ def card(cfg: dict, grid: list, today: dt.date) -> str:
             if item is None:
                 lines.append(blank())
                 continue
-            k, v = item
+            k, v, *notes = item
             lines.append(kv(k, v.replace("{uptime}", uptime(cfg["github_since"], today))))
+            lines += [note(n) for n in notes]
 
     top = 34 + PAD
     tx = W - PAD - WIDTH * CW
